@@ -35,7 +35,7 @@ A collection of practical and independent projects:
 Education & Professional Development
 
 - Bachelor of Commerce (B.Com) – Pursuing
-- ACCA – Applied Skills Student
+- ACCA – Skills level Student
 
 Career Interests
 
@@ -43,5 +43,5 @@ Data Analytics | AI Operations | Financial Analytics | Business Intelligence | B
 
 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/ritika-halder-656228303/
-- GitHub: 
+- LinkedIn: https://www.linkedin.com/in/ritika-halder-656228303
+- GitHub: https://github.com/ritika-halder/my-data-analytics-portfolio
